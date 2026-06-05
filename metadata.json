@@ -1,0 +1,6 @@
+{
+  "name": "Naro Burguer",
+  "description": "Interactive landing page for Naro Burguer",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Premium Warm Artisanal Burguer Vibrant Palette */
+  --color-amber-500: #FFB800;
+  --color-brand-primary: #000000;   /* Deep Black */
+  --color-brand-secondary: #FFB800; /* Warm Golden Yellow */
+  --color-brand-dark: #0F0F0F;      /* Absolute Deep Black */
+  --color-brand-light: #F4F4F4;     /* Crisp Light Neutral for text/cards */
+}
+
+/* Custom scroll bar or standard styles if needed */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Marquee and hover shine keyframes */
+@keyframes marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes shine {
+  0% {
+    transform: skewX(-12deg) translateX(-100%);
+  }
+  100% {
+    transform: skewX(-12deg) translateX(250%);
+  }
+}
+
+/* Helper utility class definitions */
+@utility animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 25s linear infinite;
+}
+
+@utility animate-shine {
+  animation: shine 1.6s ease-in-out infinite;
+}
